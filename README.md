@@ -19,5 +19,6 @@ Use `fastapi dev main.py` that will start the server and swagger docs. For port 
 
 The tests directory can be found in `./tests`
 
-- To run all tests use `python3 -m pytest`
-- To run a specific test use `python3 -m pytest tests/test_main.py::test_name` e.g. `python3 -m pytest tests/test_main.py::test_index_returns_hello_world_message`
+- Run all tests `python3 -m pytest`
+- Run all tests with coverage report `python3 -m pytest --cov=. --cov-report=html` for a visual representation of the tests coverage, open `htmlcov/index.html` in a browser
+- Run a specific test `python3 -m pytest tests/test_main.py::test_name` e.g. `python3 -m pytest tests/test_main.py::test_index_returns_hello_world_message`
