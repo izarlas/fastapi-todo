@@ -35,7 +35,7 @@ todos: dict[int, Todo] = {
 }
 
 
-@router.get("", response_model=list[Todo])
+@router.get("", response_model=list[Todo], status_code=status.HTTP_200_OK)
 def get_todos():
     return list(todos.values())
 
