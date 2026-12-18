@@ -1,5 +1,0 @@
-fastapi[standard]
-sqlalchemy
-pytest
-pytest-cov
-ruff

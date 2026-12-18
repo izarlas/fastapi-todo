@@ -2,4 +2,4 @@
 line-length = 100
 
 [tool.ruff.lint]
-select = ["E", "F", "I", "B", "UP", "FAST"]
+select = ["E", "F", "I", "B", "UP", "FAST", "COM812"]

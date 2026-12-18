@@ -8,7 +8,11 @@ This is a quick course in FastAPI which should implement:
 
 ## How to run it
 
-Install python dependencies using `python3 -m pip install -r requirements.txt`
+Install the Python version from `.python-version` and Pipenv using `python3 -m pip install --user pipenv`
+
+Install python dependencies, including the dev tools, into the project virtual environment using `pipenv install --dev`
+
+Activate the virtual environment using `pipenv shell`
 
 Use `fastapi dev main.py` that will start the server and swagger docs. For port forwarding use the flag `--port` and specify the port
 
